@@ -1,0 +1,14 @@
+```json
+{
+  "horario": {
+    "lunes": [],
+    "martes": [],
+    "miercoles": [],
+    "jueves": [],
+    "viernes": []
+  },
+  "material": {},
+  "colores": {},
+  "tachados": {}
+}
+```
